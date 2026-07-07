@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MotoPower | Hendrick</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+🏍️ MotoPower por Hendrick
+</div>
+
+<nav>
+
+<a href="#inicio">Início</a>
+
+<a href="#motos">Motos</a>
+
+<a href="#galeria">Galeria</a>
+
+<a href="#contato">Contato</a>
+
+<button id="dark">🌙</button>
+
+</nav>
+
+</header>
+
+<section id="inicio" class="banner">
+
+<h1>As motos mais potentes do mundo</h1>
+
+<p>Velocidade • Potência • Tecnologia</p>
+
+<button onclick="rolar()">Explorar</button>
+
+</section>
+
+<section id="motos">
+
+<h2>Motos em Destaque</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src=https://i.pinimg.com/736x/bc/08/23/bc08232693228b1341f4d9b347de190c.jpg
+<h3>Kawasaki Ninja H2R</h3>
+
+<p>🏁 Potência: 310 cv</p>
+
+<p>🚀 Velocidade: +400 km/h</p>
+
+<button class="like">❤️ Curtir</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://www.motoo.com.br/fotos/2020/11/960_720/panigale%20SP%201_23112020_19717_960_720.jpg">
+
+<h3>Ducati Panigale V4</h3>
+
+<p>🏁 Potência: 240 cv</p>
+
+<p>🚀 Velocidade: 320 km/h</p>
+
+<button class="like">❤️ Curtir</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmzhlrABRsD6fVJuzFPewinJyUF2rNIzM3HTfzX9Nu_hp5nJfXkMllHW5f&s=10">
+
+<h3>BMW M1000RR</h3>
+
+<p>🏁 Potência: 212 cv</p>
+
+<p>🚀 Velocidade: 314 km/h</p>
+
+<button class="like">❤️ Curtir</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="galeria">
+
+<h2>Galeria</h2>
+
+<div class="grid">
+
+<img src="https://i.pinimg.com/736x/82/55/38/8255382c4ad651b625d7eed540cf5fc3.jpg">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqedPIJ0Urx4Mg9Arag5SkVGz9BFRwh4e5dSG_t0xGp1a1jBU8Tx2BFvHS&s=10">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHedX5jQZBa1Ag7RoljrSbtAyrZykpCelhFrWMSzKIlL8e_5fQOWheE2wR&s=10">
+
+<img src="https://cdn.motor1.com/images/mgl/gZGoN/s1/1x1/2022-honda-crf1100l-africa-twin-adventure-sports---pearl-white-blue-red---king-of-the-mountain.webp">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU88goHm6ChdP9GZ1CgZ35cF0xPkV2SW6xPxJmF0si1KZrURBCtR_cn0U&s=10">
+
+<img src="https://i.pinimg.com/736x/41/da/f3/41daf396cfeab00daf7dbba7749e0dd0.jpg">
+
+</div>
+
+</section>
+
+<section class="contador">
+
+<h2>Moto Mais Curtida</h2>
+
+<h1 id="numero">0</h1>
+
+</section>
+
+<section id="contato">
+
+<h2>Contato</h2>
+
+<input type="text" placeholder="Nome">
+
+<input type="email" placeholder="Email">
+
+<textarea placeholder="Mensagem"></textarea>
+
+<button>Enviar</button>
+
+</section>
+
+<footer>
+
+<h3>🏍️ MotoPower</h3>
+
+<p>Projeto desenvolvido por Hendrick</p>
+
+<p>© 2026</p>
+
+</footer>
+
+<button id="topo">⬆</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
